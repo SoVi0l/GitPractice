@@ -14,3 +14,5 @@ Testing:
 
 3\. Check that Cube position X==5.
 
+4\. Check that TestSphere position X==-5.
+
